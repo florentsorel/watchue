@@ -7,7 +7,7 @@ require (
 	github.com/labstack/echo/v5 v5.4.7
 	github.com/lmittmann/tint v1.2.1
 	github.com/pressly/goose/v3 v3.30.2
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
